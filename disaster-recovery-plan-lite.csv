@@ -1,0 +1,15 @@
+step_id,phase,step,system,priority,status,owner,rto_hours,due_date,note
+DR-01,Prepare,List critical systems and owners,All systems,High,Done,IT Manager,0,2026-12-01,Sample: keep the list current.
+DR-02,Prepare,Set RTO and RPO targets per system,All systems,High,Done,IT Manager,0,2026-12-01,"Sample: one target per system, not one for all."
+DR-03,Prepare,Verify backups restore successfully,File server (sample),High,In progress,Backup Admin,4,2026-12-10,"Sample: restore test, not just backup success."
+DR-04,Prepare,Keep a printed copy of the plan off-site,All systems,Medium,Not started,IT Manager,0,2026-12-15,Sample: paper copy survives a site incident.
+DR-05,Prepare,Document recovery contact list,All systems,High,In progress,IT Manager,0,2026-12-08,Sample: roles only in the template; real names stay private.
+DR-06,Detect,Confirm the incident and declare recovery,All systems,High,Not started,Duty Officer,1,2026-12-20,Sample: confirm before declaring.
+DR-07,Detect,Notify staff and key contacts,All systems,High,Not started,Duty Officer,1,2026-12-20,"Sample: priority order, not everyone at once."
+DR-08,Recover,Restore file server from backup,File server (sample),High,Not started,Backup Admin,4,2026-12-22,Sample: verify a file opens before moving on.
+DR-09,Recover,Restore email service,Email (sample),High,Not started,System Admin,4,2026-12-22,Sample: send a test message after restore.
+DR-10,Recover,Restore ERP application,ERP (sample),Medium,Not started,ERP Admin,8,2026-12-23,Sample: check a transaction posts correctly.
+DR-11,Recover,Restore printers and shared devices,Print services (sample),Low,Not started,Support Technician,24,2026-12-24,Sample: low priority — core systems first.
+DR-12,Review,Hold a post-recovery review meeting,All systems,Medium,Not started,IT Manager,0,2026-12-30,Sample: within a week of the drill.
+DR-13,Review,Update the plan with lessons learned,All systems,Medium,Not started,IT Manager,0,2027-01-05,Sample: a plan that never changes is a plan that never learns.
+DR-14,Review,Schedule the next practice drill,All systems,Medium,Not started,IT Manager,0,2027-01-05,Sample: twice a year minimum.
